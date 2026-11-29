@@ -4578,5 +4578,45 @@
     "formats": "[\"txt\",\"json\",\"html\",\"md\"]",
     "verified_share": 1,
     "verified_requests": 5
+  },
+  {
+    "id": 465,
+    "date": "2026-11-28",
+    "entity_id": 1,
+    "requests": 17,
+    "paths": "[\"/sitemap-index.xml\",\"/sitemap-machine.xml\",\"/sitemap.xml\",\"/snapshots/2026-10\",\"/\",\"/compare/claude-searchbot-vs-perplexitybot\",\"/claims/80\",\"/compare/googlebot-vs-perplexity-user\",\"/compare/chatgpt-user-vs-googlebot\",\"/compare/claude-searchbot-vs-perplexitybot.md\",\"/compare/claude-searchbot-vs-perplexitybot.json\",\"/claims/80.md\",\"/claims/80.json\",\"/compare/googlebot-vs-perplexity-user.json\",\"/compare/googlebot-vs-perplexity-user.md\",\"/compare/chatgpt-user-vs-googlebot.md\",\"/compare/chatgpt-user-vs-googlebot.json\"]",
+    "formats": "[\"xml\",\"html\",\"md\",\"json\"]",
+    "verified_share": 1,
+    "verified_requests": 17
+  },
+  {
+    "id": 466,
+    "date": "2026-11-28",
+    "entity_id": 2,
+    "requests": 3,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 3
+  },
+  {
+    "id": 467,
+    "date": "2026-11-28",
+    "entity_id": 10,
+    "requests": 39,
+    "paths": "[\"/snapshots/2026-10\",\"/robots.txt\",\"/fields/honours_crawl_delay\",\"/fields/robots_txt_fetch_marker\",\"/fields/observed_format_pass_order\",\"/\",\"/fields/opt_out_mechanism\",\"/fields/observed_requested_mcp_endpoint\",\"/fields/observed_first_request_path\",\"/data\",\"/compare/applebot-vs-perplexitybot\",\"/fields/what_it_controls\",\"/fields/cites_sources\",\"/claims/55\"]",
+    "formats": "[\"html\",\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 39
+  },
+  {
+    "id": 468,
+    "date": "2026-11-28",
+    "entity_id": 13,
+    "requests": 2,
+    "paths": "[\"/compare/chatgpt-user-vs-gptbot\",\"/fields/user_agent_string_full.md\"]",
+    "formats": "[\"html\",\"md\"]",
+    "verified_share": 1,
+    "verified_requests": 2
   }
 ]
