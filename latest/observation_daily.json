@@ -4668,5 +4668,65 @@
     "formats": "[\"txt\",\"md\"]",
     "verified_share": 1,
     "verified_requests": 2
+  },
+  {
+    "id": 474,
+    "date": "2026-11-30",
+    "entity_id": 1,
+    "requests": 20,
+    "paths": "[\"/sitemap-index.xml\",\"/sitemap-machine.xml\",\"/sitemap.xml\",\"/snapshots/2026-10\",\"/\",\"/claims/19\",\"/.md\",\"/.json\",\"/compare/applebot-extended-vs-oai-adsbot\",\"/compare/chatgpt-user-vs-perplexity-user\",\"/compare/googleother-vs-oai-adsbot\",\"/compare/oai-adsbot-vs-perplexity-user\",\"/compare/applebot-extended-vs-oai-adsbot.md\",\"/compare/applebot-extended-vs-oai-adsbot.json\",\"/compare/chatgpt-user-vs-perplexity-user.json\",\"/compare/chatgpt-user-vs-perplexity-user.md\",\"/compare/googleother-vs-oai-adsbot.json\",\"/compare/googleother-vs-oai-adsbot.md\",\"/compare/oai-adsbot-vs-perplexity-user.json\",\"/compare/oai-adsbot-vs-perplexity-user.md\"]",
+    "formats": "[\"xml\",\"html\",\"md\",\"json\"]",
+    "verified_share": 1,
+    "verified_requests": 20
+  },
+  {
+    "id": 475,
+    "date": "2026-11-30",
+    "entity_id": 2,
+    "requests": 4,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 4
+  },
+  {
+    "id": 476,
+    "date": "2026-11-30",
+    "entity_id": 5,
+    "requests": 13,
+    "paths": "[\"/robots.txt\",\"/sitemap-index.xml\",\"/sitemap.xml\",\"/sitemap-machine.xml\"]",
+    "formats": "[\"txt\",\"xml\"]",
+    "verified_share": 1,
+    "verified_requests": 13
+  },
+  {
+    "id": 477,
+    "date": "2026-11-30",
+    "entity_id": 8,
+    "requests": 2,
+    "paths": "[\"/robots.txt\",\"/\"]",
+    "formats": "[\"txt\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 2
+  },
+  {
+    "id": 478,
+    "date": "2026-11-30",
+    "entity_id": 10,
+    "requests": 54,
+    "paths": "[\"/robots.txt\",\"/snapshots/2026-10\",\"/claims/114\",\"/fields/observed_requested_mcp_endpoint\",\"/fields/opt_out_mechanism\",\"/fields/respects_robots_txt\",\"/fields/separate_search_and_training_tokens\",\"/fields/observed_format_pass_order\",\"/fields/observed_paths_fetched\",\"/fields/what_it_controls\",\"/crawlers/googleother\",\"/fields\",\"/snapshots/2026-10.md\",\"/snapshots/2026-09\",\"/fields/user_fetch_exception_documented\",\"/fields/user_agent_string_full\",\"/observed/perplexity-user\",\"/claims/60\",\"/fields/observed_fetches_markdown\",\"/crawlers/perplexity-user\",\"/compare/google-extended-vs-oai-searchbot\",\"/claims/88\",\"/data\",\"/claims/71\",\"/claims/43\",\"/questions/3050a0ef31fe84bc2169c49e6513e17941f48a2c15f4720e45038792c2c8d29d\",\"/fields/anti_circumvention_stance\",\"/claims/33\",\"/compare/claude-searchbot-vs-oai-adsbot\"]",
+    "formats": "[\"txt\",\"html\",\"md\"]",
+    "verified_share": 1,
+    "verified_requests": 54
+  },
+  {
+    "id": 479,
+    "date": "2026-11-30",
+    "entity_id": 13,
+    "requests": 1,
+    "paths": "[\"/compare/claude-user-vs-gptbot\"]",
+    "formats": "[\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 1
   }
 ]

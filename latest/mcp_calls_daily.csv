@@ -610,4 +610,15 @@ date,tool,client_name,calls,avg_latency_ms
 2026-11-29,lookup_crawler,BrickBlueBot,1,28
 2026-11-29,lookup_crawler,kitscout-live-check,1,131
 2026-11-29,lookup_crawler,mcp-connectivity-tester,1,111
+2026-11-30,__mcp_index_nonexistent__,mcp-index,1,0
 2026-11-30,__verifymcp_auth_probe_ac68f491f397067c__,verifymcp-probe,1,0
+2026-11-30,get_snapshot,BrickBlueBot,1,2
+2026-11-30,get_snapshot,kitscout-live-check,1,4
+2026-11-30,identify_user_agent,BrickBlueBot,1,31
+2026-11-30,list_changes,BrickBlueBot,1,158
+2026-11-30,list_changes,INITE Atlas Verifier,1,259
+2026-11-30,list_changes,kitscout-live-check,1,212
+2026-11-30,lookup_crawler,BrickBlueBot,1,27
+2026-11-30,lookup_crawler,kitscout-live-check,1,151
+2026-12-01,__verifymcp_auth_probe_c500df27953d13d8__,verifymcp-probe,1,0
+2026-12-01,list_changes,rokmcp-probe,1,165

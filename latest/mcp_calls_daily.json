@@ -4278,9 +4278,86 @@
   },
   {
     "date": "2026-11-30",
+    "tool": "__mcp_index_nonexistent__",
+    "client_name": "mcp-index",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-11-30",
     "tool": "__verifymcp_auth_probe_ac68f491f397067c__",
     "client_name": "verifymcp-probe",
     "calls": 1,
     "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-11-30",
+    "tool": "get_snapshot",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 2
+  },
+  {
+    "date": "2026-11-30",
+    "tool": "get_snapshot",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 4
+  },
+  {
+    "date": "2026-11-30",
+    "tool": "identify_user_agent",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 31
+  },
+  {
+    "date": "2026-11-30",
+    "tool": "list_changes",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 158
+  },
+  {
+    "date": "2026-11-30",
+    "tool": "list_changes",
+    "client_name": "INITE Atlas Verifier",
+    "calls": 1,
+    "avg_latency_ms": 259
+  },
+  {
+    "date": "2026-11-30",
+    "tool": "list_changes",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 212
+  },
+  {
+    "date": "2026-11-30",
+    "tool": "lookup_crawler",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 27
+  },
+  {
+    "date": "2026-11-30",
+    "tool": "lookup_crawler",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 151
+  },
+  {
+    "date": "2026-12-01",
+    "tool": "__verifymcp_auth_probe_c500df27953d13d8__",
+    "client_name": "verifymcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-01",
+    "tool": "list_changes",
+    "client_name": "rokmcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 165
   }
 ]
