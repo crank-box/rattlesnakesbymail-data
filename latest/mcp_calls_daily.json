@@ -4348,6 +4348,13 @@
   },
   {
     "date": "2026-12-01",
+    "tool": "__mcp_index_nonexistent__",
+    "client_name": "mcp-index",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-01",
     "tool": "__verifymcp_auth_probe_c500df27953d13d8__",
     "client_name": "verifymcp-probe",
     "calls": 1,
@@ -4355,9 +4362,86 @@
   },
   {
     "date": "2026-12-01",
+    "tool": "get_snapshot",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 13
+  },
+  {
+    "date": "2026-12-01",
+    "tool": "list_changes",
+    "client_name": "FaceabotProbe",
+    "calls": 1,
+    "avg_latency_ms": 134
+  },
+  {
+    "date": "2026-12-01",
+    "tool": "list_changes",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 231
+  },
+  {
+    "date": "2026-12-01",
+    "tool": "list_changes",
+    "client_name": "mcp",
+    "calls": 1,
+    "avg_latency_ms": 138
+  },
+  {
+    "date": "2026-12-01",
     "tool": "list_changes",
     "client_name": "rokmcp-probe",
     "calls": 1,
     "avg_latency_ms": 165
+  },
+  {
+    "date": "2026-12-01",
+    "tool": "lookup_crawler",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 29
+  },
+  {
+    "date": "2026-12-01",
+    "tool": "lookup_crawler",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 196
+  },
+  {
+    "date": "2026-12-02",
+    "tool": "__verifymcp_auth_probe_553783bb7d1b08e0__",
+    "client_name": "verifymcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-02",
+    "tool": "get_snapshot",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 3
+  },
+  {
+    "date": "2026-12-02",
+    "tool": "identify_user_agent",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 45
+  },
+  {
+    "date": "2026-12-02",
+    "tool": "list_changes",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 142
+  },
+  {
+    "date": "2026-12-02",
+    "tool": "list_changes",
+    "client_name": "rokmcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 171
   }
 ]
