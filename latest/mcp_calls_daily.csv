@@ -631,6 +631,14 @@ date,tool,client_name,calls,avg_latency_ms
 2026-12-01,lookup_crawler,kitscout-live-check,1,196
 2026-12-02,__verifymcp_auth_probe_553783bb7d1b08e0__,verifymcp-probe,1,0
 2026-12-02,get_snapshot,BrickBlueBot,1,3
+2026-12-02,get_snapshot,kitscout-live-check,1,4
 2026-12-02,identify_user_agent,BrickBlueBot,1,45
 2026-12-02,list_changes,BrickBlueBot,1,142
+2026-12-02,list_changes,kitscout-live-check,1,220
+2026-12-02,list_changes,mcphub-paid-probe,1,337
 2026-12-02,list_changes,rokmcp-probe,1,171
+2026-12-02,lookup_crawler,BrickBlueBot,1,34
+2026-12-02,lookup_crawler,kitscout-live-check,1,161
+2026-12-03,__mcp_index_nonexistent__,mcp-index,1,0
+2026-12-03,__verifymcp_auth_probe_3ca63f0eccf1322e__,verifymcp-probe,1,0
+2026-12-03,list_changes,rokmcp-probe,1,162
