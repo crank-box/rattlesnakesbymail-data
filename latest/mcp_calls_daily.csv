@@ -654,5 +654,15 @@ date,tool,client_name,calls,avg_latency_ms
 2026-12-03,lookup_crawler,kitscout-live-check,1,210
 2026-12-03,lookup_crawler,mcpyp-incremental,1,110
 2026-12-03,mcp_check_probe_nonexistent_tool,mcp-check,1,0
+2026-12-04,__mcp_index_nonexistent__,mcp-index,1,0
 2026-12-04,__verifymcp_auth_probe_34f0279656a7449d__,verifymcp-probe,1,0
+2026-12-04,get_snapshot,BrickBlueBot,1,6
+2026-12-04,get_snapshot,kitscout-live-check,1,4
+2026-12-04,identify_user_agent,BrickBlueBot,1,42
+2026-12-04,list_changes,BrickBlueBot,1,169
+2026-12-04,list_changes,kitscout-live-check,1,210
+2026-12-04,list_changes,mcplib,1,200
 2026-12-04,list_changes,rokmcp-probe,1,138
+2026-12-04,lookup_crawler,BrickBlueBot,1,40
+2026-12-04,lookup_crawler,kitscout-live-check,1,157
+2026-12-05,__verifymcp_auth_probe_f823141e1bc3aa9e__,verifymcp-probe,1,0
