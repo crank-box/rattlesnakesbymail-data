@@ -4948,5 +4948,55 @@
     "formats": "[\"md\",\"txt\"]",
     "verified_share": 1,
     "verified_requests": 3
+  },
+  {
+    "id": 502,
+    "date": "2026-12-05",
+    "entity_id": 1,
+    "requests": 21,
+    "paths": "[\"/snapshots/2026-11\",\"/sitemap-index.xml\",\"/snapshots/2026-10\"]",
+    "formats": "[\"html\",\"xml\"]",
+    "verified_share": 1,
+    "verified_requests": 21
+  },
+  {
+    "id": 503,
+    "date": "2026-12-05",
+    "entity_id": 2,
+    "requests": 14,
+    "paths": "[\"/robots.txt\",\"/claims/4\",\"/claims/2\",\"/claims/1\",\"/claims/3\",\"/claims/5\",\"/claims/6\",\"/claims/7\",\"/claims/9\"]",
+    "formats": "[\"txt\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 14
+  },
+  {
+    "id": 504,
+    "date": "2026-12-05",
+    "entity_id": 5,
+    "requests": 24,
+    "paths": "[\"/robots.txt\",\"/favicon.ico\",\"/sitemap-machine.xml\",\"/sitemap-index.xml\",\"/sitemap.xml\",\"/snapshots/2026-11\",\"/snapshots\",\"/snapshots/2026-11.csv\",\"/snapshots/2026-11.json\",\"/snapshots/2026-11.md\"]",
+    "formats": "[\"txt\",\"html\",\"xml\",\"csv\",\"json\",\"md\"]",
+    "verified_share": 1,
+    "verified_requests": 24
+  },
+  {
+    "id": 505,
+    "date": "2026-12-05",
+    "entity_id": 10,
+    "requests": 61,
+    "paths": "[\"/robots.txt\",\"/fields/opt_out_mechanism\",\"/data/latest/questions.json\",\"/fields/observed_fetches_json\",\"/fields/scope_of_crawling\",\"/compare/claude-searchbot-vs-googleother\",\"/data\",\"/compare/oai-adsbot-vs-perplexity-user\",\"/fields/anti_circumvention_stance\",\"/snapshots/2026-11\",\"/data/latest/observation_daily.json\",\"/compare/claude-searchbot-vs-oai-adsbot\",\"/questions/eaaa86558b443873916376dc4d0546f60ee5d890631698c41768fb619582451c\",\"/claims/43\",\"/compare/gptbot-vs-perplexitybot\",\"/fields/follows_noarchive\",\"/crawlers/claude-searchbot\",\"/snapshots/2026-10\",\"/snapshots/2026-11.json\",\"/fields/respects_robots_txt\",\"/favicon.ico\",\"/data/latest/entities.json\"]",
+    "formats": "[\"txt\",\"html\",\"json\"]",
+    "verified_share": 1,
+    "verified_requests": 61
+  },
+  {
+    "id": 506,
+    "date": "2026-12-05",
+    "entity_id": 13,
+    "requests": 3,
+    "paths": "[\"/compare/googlebot-vs-gptbot.md\",\"/claims/52.md\",\"/compare/applebot-extended-vs-claude-searchbot.md\"]",
+    "formats": "[\"md\"]",
+    "verified_share": 1,
+    "verified_requests": 3
   }
 ]
