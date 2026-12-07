@@ -678,4 +678,14 @@ date,tool,client_name,calls,avg_latency_ms
 2026-12-05,list_changes,rokmcp-probe,1,144
 2026-12-05,lookup_crawler,BrickBlueBot,1,31
 2026-12-05,lookup_crawler,kitscout-live-check,1,155
+2026-12-06,__mcp_index_nonexistent__,mcp-index,1,0
 2026-12-06,__verifymcp_auth_probe_0c7960020149f2fb__,verifymcp-probe,1,0
+2026-12-06,get_snapshot,BrickBlueBot,1,9
+2026-12-06,get_snapshot,kitscout-live-check,1,2
+2026-12-06,identify_user_agent,BrickBlueBot,1,37
+2026-12-06,list_changes,BrickBlueBot,1,180
+2026-12-06,list_changes,kitscout-live-check,1,203
+2026-12-06,list_changes,rokmcp-probe,1,133
+2026-12-06,lookup_crawler,kitscout-live-check,1,129
+2026-12-07,__verifymcp_auth_probe_66457762cac56af4__,verifymcp-probe,1,0
+2026-12-07,lookup_crawler,BrickBlueBot,1,26

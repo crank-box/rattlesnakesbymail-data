@@ -4998,5 +4998,55 @@
     "formats": "[\"md\"]",
     "verified_share": 1,
     "verified_requests": 3
+  },
+  {
+    "id": 507,
+    "date": "2026-12-06",
+    "entity_id": 1,
+    "requests": 22,
+    "paths": "[\"/snapshots/2026-11\",\"/sitemap-index.xml\",\"/sitemap.xml\",\"/sitemap-machine.xml\",\"/snapshots/2026-10\"]",
+    "formats": "[\"html\",\"xml\"]",
+    "verified_share": 1,
+    "verified_requests": 22
+  },
+  {
+    "id": 508,
+    "date": "2026-12-06",
+    "entity_id": 2,
+    "requests": 3,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 3
+  },
+  {
+    "id": 509,
+    "date": "2026-12-06",
+    "entity_id": 10,
+    "requests": 62,
+    "paths": "[\"/snapshots/2026-11\",\"/robots.txt\",\"/claims/110\",\"/questions/62283b8afc52091cd7cc5c2fbea34e6abe849012ec779dd4dfabd0553e908f92\",\"/crawlers/google-extended\",\"/compare/bingbot-vs-googlebot\",\"/compare/chatgpt-user-vs-oai-adsbot\",\"/data/latest/mcp_calls_daily.json\",\"/fields/robots_txt_fetch_marker\",\"/fields/separate_search_and_training_tokens\",\"/snapshots/2026-10\",\"/claims/13\",\"/\",\"/claims/118\",\"/claims/65\",\"/claims/47\",\"/fields/what_it_controls\",\"/data/latest/notes.json\",\"/compare/bingbot-vs-google-extended\",\"/fields/robots_txt_token\",\"/claims/60\"]",
+    "formats": "[\"html\",\"txt\",\"json\"]",
+    "verified_share": 0.9838709677419355,
+    "verified_requests": 61
+  },
+  {
+    "id": 510,
+    "date": "2026-12-06",
+    "entity_id": 11,
+    "requests": 1,
+    "paths": "[\"/favicon.ico\"]",
+    "formats": "[\"html\"]",
+    "verified_share": 0,
+    "verified_requests": 0
+  },
+  {
+    "id": 511,
+    "date": "2026-12-06",
+    "entity_id": 13,
+    "requests": 2,
+    "paths": "[\"/claims/123.md\",\"/compare/chatgpt-user-vs-claude-user.md\"]",
+    "formats": "[\"md\"]",
+    "verified_share": 1,
+    "verified_requests": 2
   }
 ]
