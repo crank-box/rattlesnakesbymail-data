@@ -5098,5 +5098,75 @@
     "formats": "[\"txt\",\"html\"]",
     "verified_share": 1,
     "verified_requests": 2
+  },
+  {
+    "id": 517,
+    "date": "2026-12-08",
+    "entity_id": 1,
+    "requests": 15,
+    "paths": "[\"/snapshots/2026-11\",\"/sitemap-index.xml\",\"/sitemap-machine.xml\",\"/snapshots/2026-10\"]",
+    "formats": "[\"html\",\"xml\"]",
+    "verified_share": 1,
+    "verified_requests": 15
+  },
+  {
+    "id": 518,
+    "date": "2026-12-08",
+    "entity_id": 2,
+    "requests": 3,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 3
+  },
+  {
+    "id": 519,
+    "date": "2026-12-08",
+    "entity_id": 7,
+    "requests": 1,
+    "paths": "[\"/llms.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 1
+  },
+  {
+    "id": 520,
+    "date": "2026-12-08",
+    "entity_id": 8,
+    "requests": 3,
+    "paths": "[\"/robots.txt\",\"/\",\"/sitemap-machine.xml\"]",
+    "formats": "[\"txt\",\"html\",\"xml\"]",
+    "verified_share": 1,
+    "verified_requests": 3
+  },
+  {
+    "id": 521,
+    "date": "2026-12-08",
+    "entity_id": 10,
+    "requests": 48,
+    "paths": "[\"/robots.txt\",\"/snapshots/2026-11\",\"/snapshots/2026-10\",\"/compare/oai-adsbot-vs-perplexitybot\",\"/compare\",\"/claims/2\",\"/claims/85\",\"/claims/52\",\"/\",\"/fields/user_fetch_exception_documented\",\"/claims/69\",\"/claims/5\",\"/claims/111\",\"/claims/44\",\"/crawlers/chatgpt-user\",\"/fields/separate_search_and_training_tokens\",\"/fields\"]",
+    "formats": "[\"txt\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 48
+  },
+  {
+    "id": 522,
+    "date": "2026-12-08",
+    "entity_id": 13,
+    "requests": 2,
+    "paths": "[\"/claims/10.md\",\"/compare/applebot-vs-claudebot.md\"]",
+    "formats": "[\"md\"]",
+    "verified_share": 1,
+    "verified_requests": 2
+  },
+  {
+    "id": 523,
+    "date": "2026-12-08",
+    "entity_id": 16,
+    "requests": 4,
+    "paths": "[\"/robots.txt\",\"/snapshots/2026-11\",\"/snapshots/2026-11.json\",\"/snapshots/2026-11.md\"]",
+    "formats": "[\"txt\",\"html\",\"json\",\"md\"]",
+    "verified_share": 1,
+    "verified_requests": 4
   }
 ]

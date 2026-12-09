@@ -4936,9 +4936,107 @@
   },
   {
     "date": "2026-12-08",
+    "tool": "__mcp_index_nonexistent__",
+    "client_name": "mcp-index",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-08",
     "tool": "__verifymcp_auth_probe_d72dcf625c82e131__",
     "client_name": "verifymcp-probe",
     "calls": 1,
     "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-08",
+    "tool": "get_snapshot",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 2
+  },
+  {
+    "date": "2026-12-08",
+    "tool": "list_changes",
+    "client_name": "INITE Atlas Verifier",
+    "calls": 1,
+    "avg_latency_ms": 284
+  },
+  {
+    "date": "2026-12-08",
+    "tool": "list_changes",
+    "client_name": "Rotto",
+    "calls": 1,
+    "avg_latency_ms": 131
+  },
+  {
+    "date": "2026-12-08",
+    "tool": "list_changes",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 188
+  },
+  {
+    "date": "2026-12-08",
+    "tool": "list_changes",
+    "client_name": "mcp-client-com.rattlesnakesbymail-rattlesnakesbymail",
+    "calls": 1,
+    "avg_latency_ms": 19814
+  },
+  {
+    "date": "2026-12-08",
+    "tool": "list_changes",
+    "client_name": "rokmcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 146
+  },
+  {
+    "date": "2026-12-08",
+    "tool": "lookup_crawler",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 26
+  },
+  {
+    "date": "2026-12-08",
+    "tool": "lookup_crawler",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 146
+  },
+  {
+    "date": "2026-12-08",
+    "tool": "lookup_crawler",
+    "client_name": "stork-relay",
+    "calls": 1,
+    "avg_latency_ms": 109
+  },
+  {
+    "date": "2026-12-09",
+    "tool": "__verifymcp_auth_probe_f7cf53d9fa7524ed__",
+    "client_name": "verifymcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-09",
+    "tool": "get_snapshot",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 3
+  },
+  {
+    "date": "2026-12-09",
+    "tool": "identify_user_agent",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 28
+  },
+  {
+    "date": "2026-12-09",
+    "tool": "list_changes",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 158
   }
 ]
