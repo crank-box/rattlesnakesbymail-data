@@ -715,7 +715,27 @@ date,tool,client_name,calls,avg_latency_ms
 2026-12-08,lookup_crawler,BrickBlueBot,1,26
 2026-12-08,lookup_crawler,kitscout-live-check,1,146
 2026-12-08,lookup_crawler,stork-relay,1,109
+2026-12-09,__mcp_index_nonexistent__,mcp-index,1,0
 2026-12-09,__verifymcp_auth_probe_f7cf53d9fa7524ed__,verifymcp-probe,1,0
+2026-12-09,ask,unknown,1,0
+2026-12-09,get_snapshot,BAPC Paron probe,1,3
 2026-12-09,get_snapshot,BrickBlueBot,1,3
+2026-12-09,get_snapshot,kitscout-live-check,1,3
+2026-12-09,get_snapshot,unknown,1,8
 2026-12-09,identify_user_agent,BrickBlueBot,1,28
+2026-12-09,identify_user_agent,unknown,1,37
+2026-12-09,list_changes,BAPC Paron probe,1,178
 2026-12-09,list_changes,BrickBlueBot,1,158
+2026-12-09,list_changes,ProngBot,1,211
+2026-12-09,list_changes,kitscout-live-check,1,225
+2026-12-09,list_changes,mcp,1,133
+2026-12-09,list_changes,rokmcp-probe,1,162
+2026-12-09,list_changes,unknown,1,147
+2026-12-09,lookup_crawler,BrickBlueBot,1,39
+2026-12-09,lookup_crawler,apex-forge-studio,1,92
+2026-12-09,lookup_crawler,kitscout-live-check,1,152
+2026-12-09,lookup_crawler,unknown,2,96
+2026-12-09,submit_note,unknown,1,6
+2026-12-10,__verifymcp_auth_probe_33fcb7b6c443c73b__,verifymcp-probe,1,0
+2026-12-10,list_changes,FaceabotProbe,1,199
+2026-12-10,lookup_crawler,apex-forge-studio,1,86
