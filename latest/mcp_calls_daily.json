@@ -5160,10 +5160,52 @@
   },
   {
     "date": "2026-12-10",
+    "tool": "__mcp_index_nonexistent__",
+    "client_name": "mcp-index",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-10",
     "tool": "__verifymcp_auth_probe_33fcb7b6c443c73b__",
     "client_name": "verifymcp-probe",
     "calls": 1,
     "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-10",
+    "tool": "get_snapshot",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 3
+  },
+  {
+    "date": "2026-12-10",
+    "tool": "get_snapshot",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 3
+  },
+  {
+    "date": "2026-12-10",
+    "tool": "identify_user_agent",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 29
+  },
+  {
+    "date": "2026-12-10",
+    "tool": "identify_user_agent",
+    "client_name": "mcpyp-incremental",
+    "calls": 1,
+    "avg_latency_ms": 120
+  },
+  {
+    "date": "2026-12-10",
+    "tool": "list_changes",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 158
   },
   {
     "date": "2026-12-10",
@@ -5174,9 +5216,65 @@
   },
   {
     "date": "2026-12-10",
+    "tool": "list_changes",
+    "client_name": "ProngBot",
+    "calls": 1,
+    "avg_latency_ms": 191
+  },
+  {
+    "date": "2026-12-10",
+    "tool": "list_changes",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 249
+  },
+  {
+    "date": "2026-12-10",
+    "tool": "list_changes",
+    "client_name": "mcpyp-incremental",
+    "calls": 1,
+    "avg_latency_ms": 194
+  },
+  {
+    "date": "2026-12-10",
+    "tool": "list_changes",
+    "client_name": "rokmcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 141
+  },
+  {
+    "date": "2026-12-10",
+    "tool": "lookup_crawler",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 39
+  },
+  {
+    "date": "2026-12-10",
     "tool": "lookup_crawler",
     "client_name": "apex-forge-studio",
+    "calls": 2,
+    "avg_latency_ms": 85
+  },
+  {
+    "date": "2026-12-10",
+    "tool": "lookup_crawler",
+    "client_name": "kitscout-live-check",
     "calls": 1,
-    "avg_latency_ms": 86
+    "avg_latency_ms": 162
+  },
+  {
+    "date": "2026-12-10",
+    "tool": "lookup_crawler",
+    "client_name": "mcpyp-incremental",
+    "calls": 1,
+    "avg_latency_ms": 194
+  },
+  {
+    "date": "2026-12-11",
+    "tool": "__verifymcp_auth_probe_80fee08c8a9f5a04__",
+    "client_name": "verifymcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 0
   }
 ]

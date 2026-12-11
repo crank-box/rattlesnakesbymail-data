@@ -522,3 +522,8 @@ id,date,entity_id,requests,paths,formats,verified_share,verified_requests
 527,2026-12-09,13,5,"[""/compare/claudebot-vs-google-extended"",""/robots.txt"",""/compare/claude-searchbot-vs-google-extended"",""/compare/chatgpt-user-vs-oai-adsbot""]","[""html"",""txt""]",1,5
 528,2026-12-09,14,1,"[""/robots.txt""]","[""txt""]",1,1
 529,2026-12-09,16,2,"[""/robots.txt"",""/snapshots/2026-11.csv""]","[""txt"",""csv""]",1,2
+530,2026-12-10,1,16,"[""/snapshots/2026-11"",""/sitemap-index.xml"",""/sitemap.xml"",""/sitemap-machine.xml"",""/snapshots/2026-10""]","[""html"",""xml""]",1,16
+531,2026-12-10,2,3,"[""/robots.txt""]","[""txt""]",1,3
+532,2026-12-10,10,50,"[""/robots.txt"",""/snapshots/2026-11"",""/compare/oai-adsbot-vs-perplexitybot"",""/snapshots/2026-10"",""/claims/102"",""/fields/separate_search_and_training_tokens"",""/crawlers/oai-searchbot"",""/fields"",""/fields/observed_fetches_markdown"",""/questions/3008a9cd3da36dbd7db58b640d2b8c4f6e43e6a767ba573d5687bf39beb1bc64"",""/fields/user_fetch_exception_documented"",""/snapshots/2026-11.md"",""/claims/107"",""/fields/verifiable_by_rdns"",""/crawlers/claudebot"",""/claims/30"",""/crawlers/applebot"",""/claims/132"",""/compare/applebot-extended-vs-google-extended""]","[""txt"",""html"",""md""]",1,50
+533,2026-12-10,11,5,"[""/""]","[""html""]",1,5
+534,2026-12-10,13,8,"[""/claims/60.md"",""/robots.txt"",""/observed/claudebot"",""/compare/claude-searchbot-vs-claudebot"",""/claims/87"",""/claims/119"",""/claims/58""]","[""md"",""txt"",""html""]",1,8

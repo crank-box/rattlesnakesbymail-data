@@ -5228,5 +5228,55 @@
     "formats": "[\"txt\",\"csv\"]",
     "verified_share": 1,
     "verified_requests": 2
+  },
+  {
+    "id": 530,
+    "date": "2026-12-10",
+    "entity_id": 1,
+    "requests": 16,
+    "paths": "[\"/snapshots/2026-11\",\"/sitemap-index.xml\",\"/sitemap.xml\",\"/sitemap-machine.xml\",\"/snapshots/2026-10\"]",
+    "formats": "[\"html\",\"xml\"]",
+    "verified_share": 1,
+    "verified_requests": 16
+  },
+  {
+    "id": 531,
+    "date": "2026-12-10",
+    "entity_id": 2,
+    "requests": 3,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 3
+  },
+  {
+    "id": 532,
+    "date": "2026-12-10",
+    "entity_id": 10,
+    "requests": 50,
+    "paths": "[\"/robots.txt\",\"/snapshots/2026-11\",\"/compare/oai-adsbot-vs-perplexitybot\",\"/snapshots/2026-10\",\"/claims/102\",\"/fields/separate_search_and_training_tokens\",\"/crawlers/oai-searchbot\",\"/fields\",\"/fields/observed_fetches_markdown\",\"/questions/3008a9cd3da36dbd7db58b640d2b8c4f6e43e6a767ba573d5687bf39beb1bc64\",\"/fields/user_fetch_exception_documented\",\"/snapshots/2026-11.md\",\"/claims/107\",\"/fields/verifiable_by_rdns\",\"/crawlers/claudebot\",\"/claims/30\",\"/crawlers/applebot\",\"/claims/132\",\"/compare/applebot-extended-vs-google-extended\"]",
+    "formats": "[\"txt\",\"html\",\"md\"]",
+    "verified_share": 1,
+    "verified_requests": 50
+  },
+  {
+    "id": 533,
+    "date": "2026-12-10",
+    "entity_id": 11,
+    "requests": 5,
+    "paths": "[\"/\"]",
+    "formats": "[\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 5
+  },
+  {
+    "id": 534,
+    "date": "2026-12-10",
+    "entity_id": 13,
+    "requests": 8,
+    "paths": "[\"/claims/60.md\",\"/robots.txt\",\"/observed/claudebot\",\"/compare/claude-searchbot-vs-claudebot\",\"/claims/87\",\"/claims/119\",\"/claims/58\"]",
+    "formats": "[\"md\",\"txt\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 8
   }
 ]
