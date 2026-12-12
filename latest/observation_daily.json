@@ -5278,5 +5278,75 @@
     "formats": "[\"md\",\"txt\",\"html\"]",
     "verified_share": 1,
     "verified_requests": 8
+  },
+  {
+    "id": 535,
+    "date": "2026-12-11",
+    "entity_id": 1,
+    "requests": 13,
+    "paths": "[\"/snapshots/2026-11\",\"/sitemap-index.xml\",\"/sitemap.xml\",\"/snapshots/2026-10\"]",
+    "formats": "[\"html\",\"xml\"]",
+    "verified_share": 1,
+    "verified_requests": 13
+  },
+  {
+    "id": 536,
+    "date": "2026-12-11",
+    "entity_id": 2,
+    "requests": 4,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 4
+  },
+  {
+    "id": 537,
+    "date": "2026-12-11",
+    "entity_id": 3,
+    "requests": 1,
+    "paths": "[\"/compare/claude-searchbot-vs-googlebot\"]",
+    "formats": "[\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 1
+  },
+  {
+    "id": 538,
+    "date": "2026-12-11",
+    "entity_id": 8,
+    "requests": 2,
+    "paths": "[\"/robots.txt\",\"/\"]",
+    "formats": "[\"txt\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 2
+  },
+  {
+    "id": 539,
+    "date": "2026-12-11",
+    "entity_id": 10,
+    "requests": 48,
+    "paths": "[\"/robots.txt\",\"/snapshots/2026-11\",\"/claims/115\",\"/snapshots/2026-10\",\"/snapshots/2026-10.md\",\"/claims/104\",\"/\",\"/compare/claudebot-vs-googleother\",\"/data/latest\",\"/fields/separate_search_and_training_tokens\",\"/data\",\"/fields\",\"/fields/observed_fetches_markdown\",\"/questions/d0b458517fb31268c7f8ec491094d483e38a6c87aa5c27109b3292365351b17c\",\"/compare/applebot-extended-vs-claude-user\",\"/claims/109\",\"/fields/user_fetch_exception_documented\",\"/observed/perplexity-user\",\"/claims/88\",\"/claims/126\",\"/claims/4\",\"/questions/3050a0ef31fe84bc2169c49e6513e17941f48a2c15f4720e45038792c2c8d29d\",\"/fields/observed_first_request_path\"]",
+    "formats": "[\"txt\",\"html\",\"md\"]",
+    "verified_share": 1,
+    "verified_requests": 48
+  },
+  {
+    "id": 540,
+    "date": "2026-12-11",
+    "entity_id": 13,
+    "requests": 6,
+    "paths": "[\"/claims/27\",\"/claims/93\",\"/claims\",\"/questions\",\"/robots.txt\",\"/compare/applebot-extended-vs-claude-user\"]",
+    "formats": "[\"html\",\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 6
+  },
+  {
+    "id": 541,
+    "date": "2026-12-11",
+    "entity_id": 14,
+    "requests": 1,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 1
   }
 ]
