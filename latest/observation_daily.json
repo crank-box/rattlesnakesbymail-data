@@ -5348,5 +5348,65 @@
     "formats": "[\"txt\"]",
     "verified_share": 1,
     "verified_requests": 1
+  },
+  {
+    "id": 542,
+    "date": "2026-12-12",
+    "entity_id": 1,
+    "requests": 15,
+    "paths": "[\"/snapshots/2026-11\",\"/sitemap-index.xml\",\"/sitemap.xml\",\"/snapshots/2026-10\"]",
+    "formats": "[\"html\",\"xml\"]",
+    "verified_share": 1,
+    "verified_requests": 15
+  },
+  {
+    "id": 543,
+    "date": "2026-12-12",
+    "entity_id": 2,
+    "requests": 3,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 3
+  },
+  {
+    "id": 544,
+    "date": "2026-12-12",
+    "entity_id": 5,
+    "requests": 32,
+    "paths": "[\"/robots.txt\",\"/\",\"/questions/eaaa86558b443873916376dc4d0546f60ee5d890631698c41768fb619582451c\",\"/questions/e08c55e6af0f8858dae0af2af4eb4caafe28dfb739f1ed4163e9cb0d954bb2ff\",\"/questions/97b24d1729c7f32e2e09cb297328a2f7977235c746960d243536ee8b9e4e494d\",\"/questions/e61346be3fef727db8cefe0257815575a03a33698acfb1e0059140169dbd35ee\",\"/questions/064f0033dab1091575ab29137f558668ff6193e891221987fd9523c31b4ff78f\",\"/sitemap.xml\",\"/sitemap-machine.xml\",\"/sitemap-index.xml\",\"/snapshots/2026-10\",\"/snapshots/2026-09\"]",
+    "formats": "[\"txt\",\"html\",\"xml\"]",
+    "verified_share": 1,
+    "verified_requests": 32
+  },
+  {
+    "id": 545,
+    "date": "2026-12-12",
+    "entity_id": 10,
+    "requests": 43,
+    "paths": "[\"/robots.txt\",\"/fields/anti_circumvention_stance\",\"/claims/105\",\"/claims/43\",\"/questions/e08c55e6af0f8858dae0af2af4eb4caafe28dfb739f1ed4163e9cb0d954bb2ff\",\"/fields/scope_of_crawling\",\"/fields/observed_paths_fetched\",\"/claims/126\",\"/compare/claudebot-vs-googlebot\",\"/snapshots/2026-11\",\"/crawlers/bingbot\",\"/crawlers/googlebot\",\"/questions/988d882b4a74a8b8afb9f2d143bf2c538cecb7af4599cbaaa8260682d6aaf5b5\",\"/compare/perplexity-user-vs-perplexitybot\",\"/compare/google-extended-vs-perplexitybot\",\"/questions/a86f29d86c0a795732314404684c110ab915c80ca08d0a4e4ec38527c642d974\",\"/fields/follows_noarchive\",\"/compare/applebot-vs-googlebot\",\"/fields/observed_verified_request_ratio_census\",\"/snapshots/2026-10\",\"/claims/21\"]",
+    "formats": "[\"txt\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 43
+  },
+  {
+    "id": 546,
+    "date": "2026-12-12",
+    "entity_id": 13,
+    "requests": 5,
+    "paths": "[\"/robots.txt\",\"/crawlers\",\"/claims/4\",\"/fields\",\"/snapshots\"]",
+    "formats": "[\"txt\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 5
+  },
+  {
+    "id": 547,
+    "date": "2026-12-12",
+    "entity_id": 14,
+    "requests": 1,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 1
   }
 ]

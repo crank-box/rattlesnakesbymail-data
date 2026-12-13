@@ -5356,10 +5356,73 @@
   },
   {
     "date": "2026-12-12",
+    "tool": "__mcp_index_nonexistent__",
+    "client_name": "mcp-index",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-12",
     "tool": "__verifymcp_auth_probe_5de23c48c1f67a81__",
     "client_name": "verifymcp-probe",
     "calls": 1,
     "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-12",
+    "tool": "get_snapshot",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 4
+  },
+  {
+    "date": "2026-12-12",
+    "tool": "get_snapshot",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 3
+  },
+  {
+    "date": "2026-12-12",
+    "tool": "identify_user_agent",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 33
+  },
+  {
+    "date": "2026-12-12",
+    "tool": "list_changes",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 160
+  },
+  {
+    "date": "2026-12-12",
+    "tool": "list_changes",
+    "client_name": "FaceabotProbe",
+    "calls": 1,
+    "avg_latency_ms": 175
+  },
+  {
+    "date": "2026-12-12",
+    "tool": "list_changes",
+    "client_name": "ProngBot",
+    "calls": 1,
+    "avg_latency_ms": 176
+  },
+  {
+    "date": "2026-12-12",
+    "tool": "list_changes",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 165
+  },
+  {
+    "date": "2026-12-12",
+    "tool": "list_changes",
+    "client_name": "rokmcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 153
   },
   {
     "date": "2026-12-12",
@@ -5372,7 +5435,28 @@
     "date": "2026-12-12",
     "tool": "lookup_crawler",
     "client_name": "apex-forge-studio",
+    "calls": 2,
+    "avg_latency_ms": 107
+  },
+  {
+    "date": "2026-12-12",
+    "tool": "lookup_crawler",
+    "client_name": "kitscout-live-check",
     "calls": 1,
-    "avg_latency_ms": 105
+    "avg_latency_ms": 119
+  },
+  {
+    "date": "2026-12-13",
+    "tool": "__verifymcp_auth_probe_2bef5d17ab025400__",
+    "client_name": "verifymcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-13",
+    "tool": "lookup_crawler",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 25
   }
 ]
