@@ -5408,5 +5408,45 @@
     "formats": "[\"txt\"]",
     "verified_share": 1,
     "verified_requests": 1
+  },
+  {
+    "id": 548,
+    "date": "2026-12-13",
+    "entity_id": 1,
+    "requests": 34,
+    "paths": "[\"/snapshots/2026-11\",\"/sitemap-index.xml\",\"/sitemap.xml\",\"/claims/15\",\"/claims/15.md\",\"/claims/18\",\"/claims/70\",\"/fields/what_it_controls\",\"/compare/claudebot-vs-gptbot\",\"/compare/chatgpt-user-vs-claude-searchbot\",\"/compare/applebot-extended-vs-perplexitybot\",\"/claims/70.md\",\"/claims/70.json\",\"/fields/what_it_controls.json\",\"/claims/25\",\"/claims/26\",\"/compare/chatgpt-user-vs-claude-searchbot.json\",\"/compare/applebot-extended-vs-perplexitybot.md\",\"/compare/chatgpt-user-vs-claude-searchbot.md\",\"/claims/25.md\",\"/claims/25.json\",\"/claims/26.md\"]",
+    "formats": "[\"html\",\"xml\",\"md\",\"json\"]",
+    "verified_share": 1,
+    "verified_requests": 34
+  },
+  {
+    "id": 549,
+    "date": "2026-12-13",
+    "entity_id": 2,
+    "requests": 4,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 4
+  },
+  {
+    "id": 550,
+    "date": "2026-12-13",
+    "entity_id": 10,
+    "requests": 44,
+    "paths": "[\"/robots.txt\",\"/snapshots/2026-11\",\"/claims/59\",\"/snapshots/2026-10\",\"/fields/separate_search_and_training_tokens\",\"/claims/35\",\"/compare/chatgpt-user-vs-claudebot\",\"/fields\",\"/claims/117\",\"/fields/observed_fetches_markdown\",\"/claims/12\",\"/compare/oai-adsbot-vs-oai-searchbot\",\"/crawlers/oai-adsbot\",\"/data\",\"/fields/observed_first_request_path\",\"/fields/follows_noarchive\",\"/fields/observed_arrival_before_sitemap\",\"/fields/observed_verified_request_ratio_census\",\"/fields/verifiable_by_rdns\",\"/claims/62\",\"/fields/purpose_documented\",\"/fields/observed_fetches_robots_txt\"]",
+    "formats": "[\"txt\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 44
+  },
+  {
+    "id": 551,
+    "date": "2026-12-13",
+    "entity_id": 13,
+    "requests": 6,
+    "paths": "[\"/robots.txt\",\"/claims/113\",\"/compare/chatgpt-user-vs-perplexitybot\",\"/claims/14.md\",\"/claims/55\",\"/claims/68\"]",
+    "formats": "[\"txt\",\"html\",\"md\"]",
+    "verified_share": 1,
+    "verified_requests": 6
   }
 ]
