@@ -5448,5 +5448,55 @@
     "formats": "[\"txt\",\"html\",\"md\"]",
     "verified_share": 1,
     "verified_requests": 6
+  },
+  {
+    "id": 552,
+    "date": "2026-12-14",
+    "entity_id": 1,
+    "requests": 10,
+    "paths": "[\"/snapshots/2026-11\",\"/sitemap-index.xml\",\"/snapshots/2026-10\"]",
+    "formats": "[\"html\",\"xml\"]",
+    "verified_share": 1,
+    "verified_requests": 10
+  },
+  {
+    "id": 553,
+    "date": "2026-12-14",
+    "entity_id": 2,
+    "requests": 3,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 3
+  },
+  {
+    "id": 554,
+    "date": "2026-12-14",
+    "entity_id": 8,
+    "requests": 2,
+    "paths": "[\"/robots.txt\",\"/sitemap-machine.xml\"]",
+    "formats": "[\"txt\",\"xml\"]",
+    "verified_share": 1,
+    "verified_requests": 2
+  },
+  {
+    "id": 555,
+    "date": "2026-12-14",
+    "entity_id": 10,
+    "requests": 55,
+    "paths": "[\"/fields/reads_llms_txt\",\"/robots.txt\",\"/crawlers/reflectionbot\",\"/questions/c1a2c20f142a7c2d2066ae6d41474c312396a2936a5ee55deb438dc71de7c81a\",\"/snapshots/2026-11\",\"/claims/104\",\"/claims/127\",\"/fields/robots_txt_token\",\"/claims/123\",\"/claims/49\",\"/fields/anti_circumvention_stance\",\"/fields/scope_of_crawling\",\"/observed/bingbot\",\"/data\",\"/\",\"/data.json\",\"/data/latest/entities.json\",\"/crawlers\",\"/method\",\"/claims/47\",\"/claims\",\"/crawlers/google-extended\",\"/questions/1f586f71a0be68ee8ece2002622ee024a39cf4f46b0b8891d41f99a8626f5123\",\"/ads.txt\",\"/claims/147\",\"/questions\",\"/claims/61\",\"/crawlers/oai-adsbot\",\"/crawlers/claude-searchbot\"]",
+    "formats": "[\"html\",\"txt\",\"json\"]",
+    "verified_share": 0.9818181818181818,
+    "verified_requests": 54
+  },
+  {
+    "id": 556,
+    "date": "2026-12-14",
+    "entity_id": 13,
+    "requests": 8,
+    "paths": "[\"/compare/claude-user-vs-perplexitybot.md\",\"/robots.txt\",\"/claims/79\",\"/compare/chatgpt-user-vs-claude-searchbot\",\"/\",\"/claims/96\",\"/claims/49\"]",
+    "formats": "[\"md\",\"txt\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 8
   }
 ]

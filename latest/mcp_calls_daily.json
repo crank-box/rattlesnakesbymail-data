@@ -5531,6 +5531,13 @@
   },
   {
     "date": "2026-12-14",
+    "tool": "__mcp_index_nonexistent__",
+    "client_name": "mcp-index",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-14",
     "tool": "__verifymcp_auth_probe_4f62857b622908c0__",
     "client_name": "verifymcp-probe",
     "calls": 1,
@@ -5538,9 +5545,86 @@
   },
   {
     "date": "2026-12-14",
+    "tool": "get_snapshot",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 9
+  },
+  {
+    "date": "2026-12-14",
+    "tool": "get_snapshot",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 4
+  },
+  {
+    "date": "2026-12-14",
+    "tool": "identify_user_agent",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 50
+  },
+  {
+    "date": "2026-12-14",
+    "tool": "list_changes",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 163
+  },
+  {
+    "date": "2026-12-14",
+    "tool": "list_changes",
+    "client_name": "FaceabotProbe",
+    "calls": 1,
+    "avg_latency_ms": 145
+  },
+  {
+    "date": "2026-12-14",
+    "tool": "list_changes",
+    "client_name": "ProngBot",
+    "calls": 1,
+    "avg_latency_ms": 158
+  },
+  {
+    "date": "2026-12-14",
+    "tool": "list_changes",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 201
+  },
+  {
+    "date": "2026-12-14",
+    "tool": "list_changes",
+    "client_name": "rokmcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 157
+  },
+  {
+    "date": "2026-12-14",
+    "tool": "lookup_crawler",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 27
+  },
+  {
+    "date": "2026-12-14",
     "tool": "lookup_crawler",
     "client_name": "apex-forge-studio",
+    "calls": 3,
+    "avg_latency_ms": 74
+  },
+  {
+    "date": "2026-12-14",
+    "tool": "lookup_crawler",
+    "client_name": "kitscout-live-check",
     "calls": 1,
-    "avg_latency_ms": 79
+    "avg_latency_ms": 178
+  },
+  {
+    "date": "2026-12-15",
+    "tool": "__verifymcp_auth_probe_c0a06127884e2ccb__",
+    "client_name": "verifymcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 0
   }
 ]
