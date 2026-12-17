@@ -5528,5 +5528,55 @@
     "formats": "[\"html\"]",
     "verified_share": 1,
     "verified_requests": 2
+  },
+  {
+    "id": 560,
+    "date": "2026-12-16",
+    "entity_id": 1,
+    "requests": 1,
+    "paths": "[\"/sitemap-index.xml\"]",
+    "formats": "[\"xml\"]",
+    "verified_share": 1,
+    "verified_requests": 1
+  },
+  {
+    "id": 561,
+    "date": "2026-12-16",
+    "entity_id": 2,
+    "requests": 3,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 3
+  },
+  {
+    "id": 562,
+    "date": "2026-12-16",
+    "entity_id": 10,
+    "requests": 38,
+    "paths": "[\"/compare/googlebot-vs-oai-searchbot\",\"/robots.txt\",\"/claims/68\",\"/compare/applebot-extended-vs-perplexity-user\",\"/fields/user_fetch_exception_documented\",\"/claims/59\",\"/claims/23\",\"/snapshots/2026-11\",\"/claims/104\",\"/crawlers/applebot\",\"/claims/2\",\"/fields/user_agent_string_full\",\"/favicon.ico\",\"/claims/98\",\"/fields/anti_circumvention_stance\",\"/fields/scope_of_crawling\",\"/claims/6\",\"/claims/75\",\"/compare/applebot-vs-oai-adsbot\",\"/snapshots/2026-10\"]",
+    "formats": "[\"html\",\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 38
+  },
+  {
+    "id": 563,
+    "date": "2026-12-16",
+    "entity_id": 13,
+    "requests": 3,
+    "paths": "[\"/robots.txt\",\"/claims/1\",\"/compare/chatgpt-user-vs-perplexity-user\"]",
+    "formats": "[\"txt\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 3
+  },
+  {
+    "id": 564,
+    "date": "2026-12-16",
+    "entity_id": 14,
+    "requests": 1,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 1
   }
 ]
