@@ -5797,10 +5797,80 @@
   },
   {
     "date": "2026-12-17",
+    "tool": "__mcp_index_nonexistent__",
+    "client_name": "mcp-index",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-17",
+    "tool": "__verifymcp_auth_probe_230ba9596708ee6a__",
+    "client_name": "verifymcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-17",
+    "tool": "ask",
+    "client_name": "roi",
+    "calls": 1,
+    "avg_latency_ms": 435
+  },
+  {
+    "date": "2026-12-17",
+    "tool": "get_snapshot",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 7
+  },
+  {
+    "date": "2026-12-17",
     "tool": "get_snapshot",
     "client_name": "kitscout-live-check",
     "calls": 1,
     "avg_latency_ms": 3
+  },
+  {
+    "date": "2026-12-17",
+    "tool": "get_snapshot",
+    "client_name": "unknown",
+    "calls": 1,
+    "avg_latency_ms": 26
+  },
+  {
+    "date": "2026-12-17",
+    "tool": "identify_user_agent",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 38
+  },
+  {
+    "date": "2026-12-17",
+    "tool": "identify_user_agent",
+    "client_name": "unknown",
+    "calls": 1,
+    "avg_latency_ms": 45
+  },
+  {
+    "date": "2026-12-17",
+    "tool": "list_changes",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 153
+  },
+  {
+    "date": "2026-12-17",
+    "tool": "list_changes",
+    "client_name": "INITE Atlas Verifier",
+    "calls": 1,
+    "avg_latency_ms": 269
+  },
+  {
+    "date": "2026-12-17",
+    "tool": "list_changes",
+    "client_name": "ProngBot",
+    "calls": 1,
+    "avg_latency_ms": 166
   },
   {
     "date": "2026-12-17",
@@ -5811,10 +5881,31 @@
   },
   {
     "date": "2026-12-17",
+    "tool": "list_changes",
+    "client_name": "rokmcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 170
+  },
+  {
+    "date": "2026-12-17",
+    "tool": "list_changes",
+    "client_name": "unknown",
+    "calls": 1,
+    "avg_latency_ms": 187
+  },
+  {
+    "date": "2026-12-17",
+    "tool": "lookup_crawler",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 40
+  },
+  {
+    "date": "2026-12-17",
     "tool": "lookup_crawler",
     "client_name": "apex-forge-studio",
-    "calls": 1,
-    "avg_latency_ms": 49
+    "calls": 2,
+    "avg_latency_ms": 125
   },
   {
     "date": "2026-12-17",
@@ -5822,5 +5913,12 @@
     "client_name": "kitscout-live-check",
     "calls": 1,
     "avg_latency_ms": 138
+  },
+  {
+    "date": "2026-12-17",
+    "tool": "lookup_crawler",
+    "client_name": "unknown",
+    "calls": 1,
+    "avg_latency_ms": 139
   }
 ]

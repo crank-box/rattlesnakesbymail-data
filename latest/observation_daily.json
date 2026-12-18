@@ -5578,5 +5578,35 @@
     "formats": "[\"txt\"]",
     "verified_share": 1,
     "verified_requests": 1
+  },
+  {
+    "id": 565,
+    "date": "2026-12-17",
+    "entity_id": 2,
+    "requests": 3,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 3
+  },
+  {
+    "id": 566,
+    "date": "2026-12-17",
+    "entity_id": 10,
+    "requests": 7,
+    "paths": "[\"/robots.txt\",\"/data\",\"/\",\"/fields/observed_first_request_path\"]",
+    "formats": "[\"txt\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 7
+  },
+  {
+    "id": 567,
+    "date": "2026-12-17",
+    "entity_id": 13,
+    "requests": 1,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 1
   }
 ]
