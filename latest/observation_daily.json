@@ -5608,5 +5608,55 @@
     "formats": "[\"txt\"]",
     "verified_share": 1,
     "verified_requests": 1
+  },
+  {
+    "id": 568,
+    "date": "2026-12-18",
+    "entity_id": 1,
+    "requests": 1,
+    "paths": "[\"/sitemap-index.xml\"]",
+    "formats": "[\"xml\"]",
+    "verified_share": 1,
+    "verified_requests": 1
+  },
+  {
+    "id": 569,
+    "date": "2026-12-18",
+    "entity_id": 2,
+    "requests": 5,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 5
+  },
+  {
+    "id": 570,
+    "date": "2026-12-18",
+    "entity_id": 8,
+    "requests": 2,
+    "paths": "[\"/robots.txt\",\"/sitemap.xml\"]",
+    "formats": "[\"txt\",\"xml\"]",
+    "verified_share": 1,
+    "verified_requests": 2
+  },
+  {
+    "id": 571,
+    "date": "2026-12-18",
+    "entity_id": 10,
+    "requests": 36,
+    "paths": "[\"/robots.txt\",\"/fields/publishes_ip_list\",\"/snapshots/2026-11\",\"/\",\"/fields/follows_noarchive\",\"/fields/observed_verified_request_ratio_census\",\"/snapshots/2026-10\",\"/fields/separate_search_and_training_tokens\",\"/fields\",\"/fields/verifiable_by_rdns\",\"/fields/purpose_documented\",\"/fields/observed_fetches_markdown\",\"/fields/anti_circumvention_stance\",\"/fields/scope_of_crawling\"]",
+    "formats": "[\"txt\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 36
+  },
+  {
+    "id": 572,
+    "date": "2026-12-18",
+    "entity_id": 13,
+    "requests": 3,
+    "paths": "[\"/robots.txt\",\"/claims/34\",\"/claims/31\"]",
+    "formats": "[\"txt\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 3
   }
 ]

@@ -5920,5 +5920,110 @@
     "client_name": "unknown",
     "calls": 1,
     "avg_latency_ms": 139
+  },
+  {
+    "date": "2026-12-18",
+    "tool": "__mcp_index_nonexistent__",
+    "client_name": "mcp-index",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-18",
+    "tool": "__verifymcp_auth_probe_6ec6f13bad0e8427__",
+    "client_name": "verifymcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-18",
+    "tool": "get_snapshot",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 26
+  },
+  {
+    "date": "2026-12-18",
+    "tool": "get_snapshot",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 3
+  },
+  {
+    "date": "2026-12-18",
+    "tool": "identify_user_agent",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 36
+  },
+  {
+    "date": "2026-12-18",
+    "tool": "list_changes",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 151
+  },
+  {
+    "date": "2026-12-18",
+    "tool": "list_changes",
+    "client_name": "FaceabotProbe",
+    "calls": 1,
+    "avg_latency_ms": 129
+  },
+  {
+    "date": "2026-12-18",
+    "tool": "list_changes",
+    "client_name": "ProngBot",
+    "calls": 1,
+    "avg_latency_ms": 173
+  },
+  {
+    "date": "2026-12-18",
+    "tool": "list_changes",
+    "client_name": "creora-verified-execution",
+    "calls": 1,
+    "avg_latency_ms": 173
+  },
+  {
+    "date": "2026-12-18",
+    "tool": "list_changes",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 242
+  },
+  {
+    "date": "2026-12-18",
+    "tool": "list_changes",
+    "client_name": "rokmcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 145
+  },
+  {
+    "date": "2026-12-18",
+    "tool": "lookup_crawler",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 41
+  },
+  {
+    "date": "2026-12-18",
+    "tool": "lookup_crawler",
+    "client_name": "apex-forge-studio",
+    "calls": 2,
+    "avg_latency_ms": 76
+  },
+  {
+    "date": "2026-12-18",
+    "tool": "lookup_crawler",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 152
+  },
+  {
+    "date": "2026-12-19",
+    "tool": "lookup_crawler",
+    "client_name": "apex-forge-studio",
+    "calls": 1,
+    "avg_latency_ms": 107
   }
 ]
