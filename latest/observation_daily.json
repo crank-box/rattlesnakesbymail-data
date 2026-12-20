@@ -5658,5 +5658,55 @@
     "formats": "[\"txt\",\"html\"]",
     "verified_share": 1,
     "verified_requests": 3
+  },
+  {
+    "id": 573,
+    "date": "2026-12-19",
+    "entity_id": 2,
+    "requests": 4,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 4
+  },
+  {
+    "id": 574,
+    "date": "2026-12-19",
+    "entity_id": 8,
+    "requests": 2,
+    "paths": "[\"/claims/11\",\"/robots.txt\"]",
+    "formats": "[\"html\",\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 2
+  },
+  {
+    "id": 575,
+    "date": "2026-12-19",
+    "entity_id": 10,
+    "requests": 6,
+    "paths": "[\"/robots.txt\",\"/fields/robots_token_differs_from_ua\",\"/data\",\"/fields/observed_first_request_path\"]",
+    "formats": "[\"txt\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 6
+  },
+  {
+    "id": 576,
+    "date": "2026-12-19",
+    "entity_id": 13,
+    "requests": 2,
+    "paths": "[\"/robots.txt\",\"/compare/claude-user-vs-claudebot\"]",
+    "formats": "[\"txt\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 2
+  },
+  {
+    "id": 577,
+    "date": "2026-12-19",
+    "entity_id": 16,
+    "requests": 2,
+    "paths": "[\"/robots.txt\",\"/.md\"]",
+    "formats": "[\"txt\",\"md\"]",
+    "verified_share": 1,
+    "verified_requests": 2
   }
 ]

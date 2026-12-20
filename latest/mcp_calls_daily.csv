@@ -859,4 +859,12 @@ date,tool,client_name,calls,avg_latency_ms
 2026-12-18,lookup_crawler,BrickBlueBot,1,41
 2026-12-18,lookup_crawler,apex-forge-studio,2,76
 2026-12-18,lookup_crawler,kitscout-live-check,1,152
-2026-12-19,lookup_crawler,apex-forge-studio,1,107
+2026-12-19,__mcp_index_nonexistent__,mcp-index,1,0
+2026-12-19,__verifymcp_auth_probe_201c1e3f2d24a118__,verifymcp-probe,1,0
+2026-12-19,get_snapshot,kitscout-live-check,1,2
+2026-12-19,list_changes,FaceabotProbe,1,491
+2026-12-19,list_changes,ProngBot,1,246
+2026-12-19,list_changes,kitscout-live-check,1,238
+2026-12-19,list_changes,rokmcp-probe,1,144
+2026-12-19,lookup_crawler,apex-forge-studio,2,115
+2026-12-19,lookup_crawler,kitscout-live-check,1,120
