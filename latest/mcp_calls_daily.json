@@ -6081,5 +6081,131 @@
     "client_name": "kitscout-live-check",
     "calls": 1,
     "avg_latency_ms": 120
+  },
+  {
+    "date": "2026-12-20",
+    "tool": "__mcp_index_nonexistent__",
+    "client_name": "mcp-index",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-20",
+    "tool": "__verifymcp_auth_probe_1e12f0a6e18ae9fd__",
+    "client_name": "verifymcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-20",
+    "tool": "list_changes",
+    "client_name": "FaceabotProbe",
+    "calls": 1,
+    "avg_latency_ms": 449
+  },
+  {
+    "date": "2026-12-20",
+    "tool": "list_changes",
+    "client_name": "ProngBot",
+    "calls": 1,
+    "avg_latency_ms": 179
+  },
+  {
+    "date": "2026-12-20",
+    "tool": "list_changes",
+    "client_name": "otto-verifier",
+    "calls": 2,
+    "avg_latency_ms": 308
+  },
+  {
+    "date": "2026-12-20",
+    "tool": "list_changes",
+    "client_name": "rokmcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 143
+  },
+  {
+    "date": "2026-12-20",
+    "tool": "lookup_crawler",
+    "client_name": "apex-forge-studio",
+    "calls": 1,
+    "avg_latency_ms": 108
+  },
+  {
+    "date": "2026-12-20",
+    "tool": "mcptower_no_such_tool_7b3efa0a",
+    "client_name": "MCP Tower scanner",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-20",
+    "tool": "mcptower_no_such_tool_e79d9eda",
+    "client_name": "MCP Tower scanner",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-21",
+    "tool": "get_snapshot",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 2
+  },
+  {
+    "date": "2026-12-21",
+    "tool": "identify_user_agent",
+    "client_name": "OCKLU Hyper Market · MARKUS · Jual Chemical for any Industry USD 1500 · Jas Hujan Kuat Anti Rembes Rp65.000 · YouTube @profroysembel.official · ocklu.com/hypermarket · bukti MKS-7BBF1588AE",
+    "calls": 6,
+    "avg_latency_ms": 182
+  },
+  {
+    "date": "2026-12-21",
+    "tool": "list_changes",
+    "client_name": "FaceabotProbe",
+    "calls": 1,
+    "avg_latency_ms": 128
+  },
+  {
+    "date": "2026-12-21",
+    "tool": "list_changes",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 143
+  },
+  {
+    "date": "2026-12-21",
+    "tool": "list_changes",
+    "client_name": "otto-verifier",
+    "calls": 3,
+    "avg_latency_ms": 241
+  },
+  {
+    "date": "2026-12-21",
+    "tool": "list_changes",
+    "client_name": "swallow-anything",
+    "calls": 2,
+    "avg_latency_ms": 98
+  },
+  {
+    "date": "2026-12-21",
+    "tool": "lookup_crawler",
+    "client_name": "OCKLU Hyper Market · MARKUS · Jual Chemical for any Industry USD 1500 · Jas Hujan Kuat Anti Rembes Rp65.000 · YouTube @profroysembel.official · ocklu.com/hypermarket · bukti MKS-7BBF1588AE",
+    "calls": 6,
+    "avg_latency_ms": 434
+  },
+  {
+    "date": "2026-12-21",
+    "tool": "lookup_crawler",
+    "client_name": "apex-forge-studio",
+    "calls": 1,
+    "avg_latency_ms": 171
+  },
+  {
+    "date": "2026-12-21",
+    "tool": "lookup_crawler",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 163
   }
 ]

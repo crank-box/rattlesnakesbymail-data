@@ -868,3 +868,21 @@ date,tool,client_name,calls,avg_latency_ms
 2026-12-19,list_changes,rokmcp-probe,1,144
 2026-12-19,lookup_crawler,apex-forge-studio,2,115
 2026-12-19,lookup_crawler,kitscout-live-check,1,120
+2026-12-20,__mcp_index_nonexistent__,mcp-index,1,0
+2026-12-20,__verifymcp_auth_probe_1e12f0a6e18ae9fd__,verifymcp-probe,1,0
+2026-12-20,list_changes,FaceabotProbe,1,449
+2026-12-20,list_changes,ProngBot,1,179
+2026-12-20,list_changes,otto-verifier,2,308
+2026-12-20,list_changes,rokmcp-probe,1,143
+2026-12-20,lookup_crawler,apex-forge-studio,1,108
+2026-12-20,mcptower_no_such_tool_7b3efa0a,MCP Tower scanner,1,0
+2026-12-20,mcptower_no_such_tool_e79d9eda,MCP Tower scanner,1,0
+2026-12-21,get_snapshot,kitscout-live-check,1,2
+2026-12-21,identify_user_agent,OCKLU Hyper Market · MARKUS · Jual Chemical for any Industry USD 1500 · Jas Hujan Kuat Anti Rembes Rp65.000 · YouTube @profroysembel.official · ocklu.com/hypermarket · bukti MKS-7BBF1588AE,6,182
+2026-12-21,list_changes,FaceabotProbe,1,128
+2026-12-21,list_changes,kitscout-live-check,1,143
+2026-12-21,list_changes,otto-verifier,3,241
+2026-12-21,list_changes,swallow-anything,2,98
+2026-12-21,lookup_crawler,OCKLU Hyper Market · MARKUS · Jual Chemical for any Industry USD 1500 · Jas Hujan Kuat Anti Rembes Rp65.000 · YouTube @profroysembel.official · ocklu.com/hypermarket · bukti MKS-7BBF1588AE,6,434
+2026-12-21,lookup_crawler,apex-forge-studio,1,171
+2026-12-21,lookup_crawler,kitscout-live-check,1,163

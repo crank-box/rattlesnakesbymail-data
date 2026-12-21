@@ -570,3 +570,8 @@ id,date,entity_id,requests,paths,formats,verified_share,verified_requests
 575,2026-12-19,10,6,"[""/robots.txt"",""/fields/robots_token_differs_from_ua"",""/data"",""/fields/observed_first_request_path""]","[""txt"",""html""]",1,6
 576,2026-12-19,13,2,"[""/robots.txt"",""/compare/claude-user-vs-claudebot""]","[""txt"",""html""]",1,2
 577,2026-12-19,16,2,"[""/robots.txt"",""/.md""]","[""txt"",""md""]",1,2
+578,2026-12-20,2,5,"[""/robots.txt""]","[""txt""]",1,5
+579,2026-12-20,8,2,"[""/robots.txt"",""/claims/11""]","[""txt"",""html""]",1,2
+580,2026-12-20,10,6,"[""/robots.txt"",""/claims/114"",""/fields/observed_format_pass_order"",""/fields/anti_circumvention_stance"",""/fields/scope_of_crawling""]","[""txt"",""html""]",1,6
+581,2026-12-20,13,1,"[""/""]","[""html""]",0,0
+582,2026-12-20,14,1,"[""/robots.txt""]","[""txt""]",1,1

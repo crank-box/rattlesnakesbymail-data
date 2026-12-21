@@ -5708,5 +5708,55 @@
     "formats": "[\"txt\",\"md\"]",
     "verified_share": 1,
     "verified_requests": 2
+  },
+  {
+    "id": 578,
+    "date": "2026-12-20",
+    "entity_id": 2,
+    "requests": 5,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 5
+  },
+  {
+    "id": 579,
+    "date": "2026-12-20",
+    "entity_id": 8,
+    "requests": 2,
+    "paths": "[\"/robots.txt\",\"/claims/11\"]",
+    "formats": "[\"txt\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 2
+  },
+  {
+    "id": 580,
+    "date": "2026-12-20",
+    "entity_id": 10,
+    "requests": 6,
+    "paths": "[\"/robots.txt\",\"/claims/114\",\"/fields/observed_format_pass_order\",\"/fields/anti_circumvention_stance\",\"/fields/scope_of_crawling\"]",
+    "formats": "[\"txt\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 6
+  },
+  {
+    "id": 581,
+    "date": "2026-12-20",
+    "entity_id": 13,
+    "requests": 1,
+    "paths": "[\"/\"]",
+    "formats": "[\"html\"]",
+    "verified_share": 0,
+    "verified_requests": 0
+  },
+  {
+    "id": 582,
+    "date": "2026-12-20",
+    "entity_id": 14,
+    "requests": 1,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 1
   }
 ]

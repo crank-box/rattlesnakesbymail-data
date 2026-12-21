@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T03:18:00.016Z",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T03:18:00.274Z",
   "site": "Rattlesnakes By Mail",
   "site_url": "https://rattlesnakesbymail.com",
   "license": "CC BY 4.0",
@@ -12,10 +12,10 @@
     "entities": 16,
     "claims": 141,
     "changes": 141,
-    "observation_daily": 571,
+    "observation_daily": 576,
     "questions": 49,
     "notes": 2,
-    "mcp_calls_daily": 869
+    "mcp_calls_daily": 887
   },
-  "snapshot_url": "https://261218.rattlesnakesbymail.com/?c=g"
+  "snapshot_url": "https://261219.rattlesnakesbymail.com/?c=g"
 }
