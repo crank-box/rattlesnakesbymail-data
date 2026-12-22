@@ -5758,5 +5758,25 @@
     "formats": "[\"txt\"]",
     "verified_share": 1,
     "verified_requests": 1
+  },
+  {
+    "id": 583,
+    "date": "2026-12-21",
+    "entity_id": 2,
+    "requests": 5,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 5
+  },
+  {
+    "id": 584,
+    "date": "2026-12-21",
+    "entity_id": 10,
+    "requests": 18,
+    "paths": "[\"/robots.txt\",\"/snapshots/2026-10\",\"/snapshots/2026-11\",\"/fields/observed_fetches_robots_txt\",\"/fields/observed_format_pass_order\",\"/fields/separate_search_and_training_tokens\",\"/fields/publishes_ip_list\"]",
+    "formats": "[\"txt\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 18
   }
 ]
