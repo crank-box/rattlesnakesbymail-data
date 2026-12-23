@@ -5778,5 +5778,55 @@
     "formats": "[\"txt\",\"html\"]",
     "verified_share": 1,
     "verified_requests": 18
+  },
+  {
+    "id": 585,
+    "date": "2026-12-22",
+    "entity_id": 1,
+    "requests": 13,
+    "paths": "[\"/sitemap-machine.xml\",\"/compare/googleother-vs-perplexity-user.json\",\"/compare/bingbot-vs-oai-searchbot.json\",\"/compare/applebot-vs-google-extended.json\",\"/compare/googlebot-vs-gptbot.md\",\"/fields/honours_crawl_delay.json\",\"/claims/103.json\",\"/fields.json\",\"/compare/applebot-extended-vs-googleother.md\",\"/fields/robots_token_differs_from_ua.md\",\"/observed/oai-adsbot.md\",\"/crawlers/googleother.json\",\"/fields/user_fetch_exception_documented.json\"]",
+    "formats": "[\"xml\",\"json\",\"md\"]",
+    "verified_share": 1,
+    "verified_requests": 13
+  },
+  {
+    "id": 586,
+    "date": "2026-12-22",
+    "entity_id": 2,
+    "requests": 5,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 5
+  },
+  {
+    "id": 587,
+    "date": "2026-12-22",
+    "entity_id": 3,
+    "requests": 5,
+    "paths": "[\"/data\",\"/\",\"/method\",\"/observed\"]",
+    "formats": "[\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 5
+  },
+  {
+    "id": 588,
+    "date": "2026-12-22",
+    "entity_id": 10,
+    "requests": 26,
+    "paths": "[\"/robots.txt\",\"/data\",\"/fields/robots_token_differs_from_ua\",\"/snapshots/2026-11\",\"/fields/reads_llms_txt\",\"/fields/observed_first_request_path\",\"/fields\",\"/fields/observed_fetches_markdown\",\"/snapshots/2026-10\",\"/fields/observed_requested_mcp_endpoint\",\"/fields/observed_paths_fetched\",\"/fields/honours_crawl_delay\",\"/fields/anti_circumvention_stance\",\"/fields/scope_of_crawling\"]",
+    "formats": "[\"txt\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 26
+  },
+  {
+    "id": 589,
+    "date": "2026-12-22",
+    "entity_id": 14,
+    "requests": 2,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 2
   }
 ]
