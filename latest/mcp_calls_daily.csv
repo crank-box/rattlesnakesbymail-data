@@ -907,3 +907,17 @@ date,tool,client_name,calls,avg_latency_ms
 2026-12-22,list_changes,swallow-anything,1,441
 2026-12-22,lookup_crawler,apex-forge-studio,3,88
 2026-12-22,lookup_crawler,kitscout-live-check,1,140
+2026-12-23,__mcp_index_nonexistent__,mcp-index,1,0
+2026-12-23,__verifymcp_auth_probe_36bb8324f4d650a5__,verifymcp-probe,1,0
+2026-12-23,get_snapshot,BrickBlueBot,1,4
+2026-12-23,get_snapshot,kitscout-live-check,1,2
+2026-12-23,identify_user_agent,BrickBlueBot,1,47
+2026-12-23,list_changes,BrickBlueBot,1,156
+2026-12-23,list_changes,FaceabotProbe,1,149
+2026-12-23,list_changes,ProngBot,1,201
+2026-12-23,list_changes,kitscout-live-check,1,182
+2026-12-23,list_changes,mcplib,1,193
+2026-12-23,list_changes,rokmcp-probe,1,148
+2026-12-23,lookup_crawler,BrickBlueBot,1,33
+2026-12-23,lookup_crawler,apex-forge-studio,1,104
+2026-12-23,lookup_crawler,kitscout-live-check,1,130
