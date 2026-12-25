@@ -6452,5 +6452,173 @@
     "client_name": "kitscout-live-check",
     "calls": 1,
     "avg_latency_ms": 130
+  },
+  {
+    "date": "2026-12-24",
+    "tool": "__mcp_index_nonexistent__",
+    "client_name": "mcp-index",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-24",
+    "tool": "__verifymcp_auth_probe_365d554d9a0f35c1__",
+    "client_name": "verifymcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-24",
+    "tool": "ask",
+    "client_name": "mcp-auth-probe",
+    "calls": 1,
+    "avg_latency_ms": 439
+  },
+  {
+    "date": "2026-12-24",
+    "tool": "get_snapshot",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 17
+  },
+  {
+    "date": "2026-12-24",
+    "tool": "get_snapshot",
+    "client_name": "mcp-auth-probe",
+    "calls": 1,
+    "avg_latency_ms": 4
+  },
+  {
+    "date": "2026-12-24",
+    "tool": "identify_user_agent",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 33
+  },
+  {
+    "date": "2026-12-24",
+    "tool": "identify_user_agent",
+    "client_name": "mcp-auth-probe",
+    "calls": 1,
+    "avg_latency_ms": 36
+  },
+  {
+    "date": "2026-12-24",
+    "tool": "identify_user_agent",
+    "client_name": "mcpyp-incremental",
+    "calls": 1,
+    "avg_latency_ms": 94
+  },
+  {
+    "date": "2026-12-24",
+    "tool": "list_changes",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 187
+  },
+  {
+    "date": "2026-12-24",
+    "tool": "list_changes",
+    "client_name": "FaceabotProbe",
+    "calls": 1,
+    "avg_latency_ms": 142
+  },
+  {
+    "date": "2026-12-24",
+    "tool": "list_changes",
+    "client_name": "ProngBot",
+    "calls": 1,
+    "avg_latency_ms": 217
+  },
+  {
+    "date": "2026-12-24",
+    "tool": "list_changes",
+    "client_name": "mcp-auth-probe",
+    "calls": 1,
+    "avg_latency_ms": 124
+  },
+  {
+    "date": "2026-12-24",
+    "tool": "list_changes",
+    "client_name": "mcpyp-incremental",
+    "calls": 1,
+    "avg_latency_ms": 207
+  },
+  {
+    "date": "2026-12-24",
+    "tool": "list_changes",
+    "client_name": "rokmcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 155
+  },
+  {
+    "date": "2026-12-24",
+    "tool": "list_changes",
+    "client_name": "yozorai-check",
+    "calls": 1,
+    "avg_latency_ms": 506
+  },
+  {
+    "date": "2026-12-24",
+    "tool": "lookup_crawler",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 41
+  },
+  {
+    "date": "2026-12-24",
+    "tool": "lookup_crawler",
+    "client_name": "apex-forge-studio",
+    "calls": 2,
+    "avg_latency_ms": 72
+  },
+  {
+    "date": "2026-12-24",
+    "tool": "lookup_crawler",
+    "client_name": "mcp-auth-probe",
+    "calls": 1,
+    "avg_latency_ms": 134
+  },
+  {
+    "date": "2026-12-24",
+    "tool": "lookup_crawler",
+    "client_name": "mcpyp-incremental",
+    "calls": 1,
+    "avg_latency_ms": 100
+  },
+  {
+    "date": "2026-12-24",
+    "tool": "submit_note",
+    "client_name": "mcp-auth-probe",
+    "calls": 1,
+    "avg_latency_ms": 5
+  },
+  {
+    "date": "2026-12-25",
+    "tool": "get_snapshot",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 2
+  },
+  {
+    "date": "2026-12-25",
+    "tool": "list_changes",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 191
+  },
+  {
+    "date": "2026-12-25",
+    "tool": "lookup_crawler",
+    "client_name": "agent-index",
+    "calls": 1,
+    "avg_latency_ms": 174
+  },
+  {
+    "date": "2026-12-25",
+    "tool": "lookup_crawler",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 111
   }
 ]

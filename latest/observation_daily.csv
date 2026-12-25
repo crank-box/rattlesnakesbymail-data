@@ -588,3 +588,10 @@ id,date,entity_id,requests,paths,formats,verified_share,verified_requests
 593,2026-12-23,10,11,"[""/robots.txt"",""/fields/respects_robots_txt"",""/"",""/claims/56"",""/claims/100"",""/claims/91""]","[""txt"",""html""]",1,11
 594,2026-12-23,11,1,"[""/robots.txt""]","[""txt""]",1,1
 595,2026-12-23,13,1,"[""/robots.txt""]","[""txt""]",1,1
+596,2026-12-24,1,1,"[""/snapshots/2026-11""]","[""html""]",1,1
+597,2026-12-24,2,5,"[""/robots.txt""]","[""txt""]",1,5
+598,2026-12-24,8,2,"[""/robots.txt"",""/""]","[""txt"",""html""]",1,2
+599,2026-12-24,10,10,"[""/robots.txt"",""/data"",""/fields/observed_first_request_path"",""/fields/respects_robots_txt"",""/snapshots/2026-11"",""/fields/anti_circumvention_stance""]","[""txt"",""html""]",1,10
+600,2026-12-24,11,1,"[""/robots.txt""]","[""txt""]",1,1
+601,2026-12-24,13,2,"[""/robots.txt"",""/crawlers/claude-user""]","[""txt"",""html""]",1,2
+602,2026-12-24,14,1,"[""/robots.txt""]","[""txt""]",1,1
