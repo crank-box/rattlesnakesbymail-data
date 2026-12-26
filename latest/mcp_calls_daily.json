@@ -6595,6 +6595,20 @@
   },
   {
     "date": "2026-12-25",
+    "tool": "__mcp_index_nonexistent__",
+    "client_name": "mcp-index",
+    "calls": 1,
+    "avg_latency_ms": 0
+  },
+  {
+    "date": "2026-12-25",
+    "tool": "get_snapshot",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 3
+  },
+  {
+    "date": "2026-12-25",
     "tool": "get_snapshot",
     "client_name": "kitscout-live-check",
     "calls": 1,
@@ -6603,9 +6617,51 @@
   {
     "date": "2026-12-25",
     "tool": "list_changes",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 157
+  },
+  {
+    "date": "2026-12-25",
+    "tool": "list_changes",
+    "client_name": "FaceabotProbe",
+    "calls": 1,
+    "avg_latency_ms": 132
+  },
+  {
+    "date": "2026-12-25",
+    "tool": "list_changes",
+    "client_name": "ProngBot",
+    "calls": 1,
+    "avg_latency_ms": 186
+  },
+  {
+    "date": "2026-12-25",
+    "tool": "list_changes",
+    "client_name": "creora-verified-execution",
+    "calls": 1,
+    "avg_latency_ms": 191
+  },
+  {
+    "date": "2026-12-25",
+    "tool": "list_changes",
     "client_name": "kitscout-live-check",
     "calls": 1,
     "avg_latency_ms": 191
+  },
+  {
+    "date": "2026-12-25",
+    "tool": "list_changes",
+    "client_name": "rokmcp-probe",
+    "calls": 1,
+    "avg_latency_ms": 15
+  },
+  {
+    "date": "2026-12-25",
+    "tool": "lookup_crawler",
+    "client_name": "BrickBlueBot",
+    "calls": 1,
+    "avg_latency_ms": 34
   },
   {
     "date": "2026-12-25",
@@ -6617,8 +6673,50 @@
   {
     "date": "2026-12-25",
     "tool": "lookup_crawler",
+    "client_name": "apex-forge-studio",
+    "calls": 2,
+    "avg_latency_ms": 92
+  },
+  {
+    "date": "2026-12-25",
+    "tool": "lookup_crawler",
     "client_name": "kitscout-live-check",
     "calls": 1,
     "avg_latency_ms": 111
+  },
+  {
+    "date": "2026-12-25",
+    "tool": "lookup_crawler",
+    "client_name": "yozorai-check",
+    "calls": 2,
+    "avg_latency_ms": 5205
+  },
+  {
+    "date": "2026-12-26",
+    "tool": "get_snapshot",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 2
+  },
+  {
+    "date": "2026-12-26",
+    "tool": "list_changes",
+    "client_name": "FaceabotProbe",
+    "calls": 1,
+    "avg_latency_ms": 140
+  },
+  {
+    "date": "2026-12-26",
+    "tool": "list_changes",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 200
+  },
+  {
+    "date": "2026-12-26",
+    "tool": "lookup_crawler",
+    "client_name": "kitscout-live-check",
+    "calls": 1,
+    "avg_latency_ms": 154
   }
 ]

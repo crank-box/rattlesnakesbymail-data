@@ -5958,5 +5958,45 @@
     "formats": "[\"txt\"]",
     "verified_share": 1,
     "verified_requests": 1
+  },
+  {
+    "id": 603,
+    "date": "2026-12-25",
+    "entity_id": 1,
+    "requests": 3,
+    "paths": "[\"/sitemap-index.xml\",\"/snapshots/2026-11\"]",
+    "formats": "[\"xml\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 3
+  },
+  {
+    "id": 604,
+    "date": "2026-12-25",
+    "entity_id": 2,
+    "requests": 4,
+    "paths": "[\"/robots.txt\"]",
+    "formats": "[\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 4
+  },
+  {
+    "id": 605,
+    "date": "2026-12-25",
+    "entity_id": 8,
+    "requests": 4,
+    "paths": "[\"/sitemap-index.xml\",\"/robots.txt\",\"/\"]",
+    "formats": "[\"xml\",\"txt\",\"html\"]",
+    "verified_share": 1,
+    "verified_requests": 4
+  },
+  {
+    "id": 606,
+    "date": "2026-12-25",
+    "entity_id": 10,
+    "requests": 38,
+    "paths": "[\"/snapshots/2026-11\",\"/fields/publishes_ip_list\",\"/robots.txt\",\"/fields/scope_of_crawling\",\"/fields/what_it_controls\",\"/fields/opt_out_mechanism\",\"/snapshots/2026-10\",\"/fields/robots_txt_token\",\"/fields/robots_txt_fetch_marker\",\"/fields/separate_search_and_training_tokens\",\"/fields/observed_fetches_json\",\"/fields\",\"/fields/observed_fetches_markdown\",\"/compare/claude-searchbot-vs-claude-user\",\"/fields/observed_requested_mcp_endpoint\"]",
+    "formats": "[\"html\",\"txt\"]",
+    "verified_share": 1,
+    "verified_requests": 38
   }
 ]

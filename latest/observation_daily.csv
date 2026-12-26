@@ -595,3 +595,7 @@ id,date,entity_id,requests,paths,formats,verified_share,verified_requests
 600,2026-12-24,11,1,"[""/robots.txt""]","[""txt""]",1,1
 601,2026-12-24,13,2,"[""/robots.txt"",""/crawlers/claude-user""]","[""txt"",""html""]",1,2
 602,2026-12-24,14,1,"[""/robots.txt""]","[""txt""]",1,1
+603,2026-12-25,1,3,"[""/sitemap-index.xml"",""/snapshots/2026-11""]","[""xml"",""html""]",1,3
+604,2026-12-25,2,4,"[""/robots.txt""]","[""txt""]",1,4
+605,2026-12-25,8,4,"[""/sitemap-index.xml"",""/robots.txt"",""/""]","[""xml"",""txt"",""html""]",1,4
+606,2026-12-25,10,38,"[""/snapshots/2026-11"",""/fields/publishes_ip_list"",""/robots.txt"",""/fields/scope_of_crawling"",""/fields/what_it_controls"",""/fields/opt_out_mechanism"",""/snapshots/2026-10"",""/fields/robots_txt_token"",""/fields/robots_txt_fetch_marker"",""/fields/separate_search_and_training_tokens"",""/fields/observed_fetches_json"",""/fields"",""/fields/observed_fetches_markdown"",""/compare/claude-searchbot-vs-claude-user"",""/fields/observed_requested_mcp_endpoint""]","[""html"",""txt""]",1,38
